@@ -1,0 +1,24 @@
+/* ------------------------- ESTILOS GENERALES ------------------------- */
+body {
+    background-color: black;
+}
+
+/* ------------------------- CAROUSEL ------------------------- */
+#carouselExampleIndicators {
+    max-width: 500px;
+    margin: auto;
+    max-height: 250px;
+    overflow: hidden;
+}
+
+#carouselExampleIndicators .carousel-item img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* ------------------------- SECCIONES CON TEXTO CLARO ------------------------- */
+#reservas p,
+#contacto p {
+    color: white !important;
+}
